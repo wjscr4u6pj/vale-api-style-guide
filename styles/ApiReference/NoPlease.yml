@@ -1,0 +1,6 @@
+extends: existence
+message: "Drop '%s'; the instruction is already imperative."
+level: warning
+ignorecase: true
+tokens:
+  - please
