@@ -54,6 +54,16 @@ vale --config .vale.ini ../api-docs/reference
 | `ApiReference.HttpMethodsUpper` | error | heading | HTTP methods must be uppercase |
 | `ApiReference.Substitutions` | suggestion | prose | "e.g." and "i.e." become English |
 
+## Tests
+
+The suite runs Vale over two fixtures: one dirty page that must trigger every
+rule, and one clean page that must stay silent. It skips when `vale` is not on
+`PATH`.
+
+```sh
+python3 -m unittest discover tests
+```
+
 ## Layout
 
 ```
@@ -61,6 +71,7 @@ vale --config .vale.ini ../api-docs/reference
 styles/ApiReference/*.yml       Rule definitions
 scripts/lint_docs.py            Runs Vale and prints a severity summary
 fixtures/charges.md             Sample page with known violations
+tests/                          Fixtures and rule assertions
 ```
 
 ## Adding a rule
