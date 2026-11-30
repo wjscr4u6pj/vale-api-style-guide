@@ -1,0 +1,11 @@
+extends: existence
+message: "Write the HTTP method in uppercase, for example 'GET /v1/charges'."
+level: error
+scope: heading
+ignorecase: false
+tokens:
+  - get
+  - post
+  - put
+  - patch
+  - delete
